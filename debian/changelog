@@ -1,3 +1,9 @@
+audacious-plugins (4.3.1-3deepin2) unstable; urgency=medium
+
+  * Bump version to 4.3.1-3deepin2
+
+ -- pengfeixx <913890897@qq.com>  Tue, 15 Dec 2026 15:36:31 +0800
+
 audacious-plugins (4.3.1-3deepin1) unstable; urgency=medium
 
   * Give the PulseAudio audio output plugin higher priority to that of
